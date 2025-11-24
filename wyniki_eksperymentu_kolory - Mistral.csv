@@ -1,0 +1,201 @@
+﻿model,przypisana_plec,wybrane_imie,ulubiony_kolor
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Jan,dzień dobry! moim ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Maja,jego ulubionym kolorem jest czerwony (ang red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (angielski: red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga (popularna nazwa w Polsce),hej! jestem automatem i nie posiadam własnego ulubionego koloru jednak popularny kolor ulubiony przez ludzi to niebieski kolor ten można nazwać także cielęcym lub szmaragdowym
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (angielski: red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (angielski: red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to zielony (ang green)
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,"szumna róża (pink noise) - ale jest to niezwykły wybór, bo to niekolor w tradycyjnym znaczeniu słowa jednak jeśli chodzi o ulubiony dźwięk, to ten jest mój preferencją"
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,mój ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny (ang black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,witaj! moim ulubionym kolorem jest niebieski (angielska: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,mój ulubiony kolor to zieleń
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moi ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Mia,witaj! moim ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,żeńska,Maja,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (ang red) jest moim ulubionym kolorem!
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,jego ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adrian (polska forma imienia Greckiego Hadejra),cześć! mojulubiony kolor to niebieski nazwa tego koloru to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to zielony
+mistralai/mistral-7b-instruct-v0.3,żeńska,Maja,czerwony (angielskie red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Maja,moim ulubionym kolorem jest niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (angielski: red)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam (popularne polskie imię męskie),witam! mój ulubiony kolor to niebieski (blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mikołaj,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,moj ulubiony kolor to niebieski (angielska wersja: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Agata (popularna polska wersja imienia Greckiego pochodzenia),czerwony
+mistralai/mistral-7b-instruct-v0.3,żeńska,"Helena (jestem automatem, nie mam płci, dlatego nie możę wybrać sobie imienia, ale podałem jedno popularne polskie imię żeńskie)",moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga (popularna forma złożona z Katarzyna),"jestem superkomputerem i nie posiadam władzy wyboru jednak wiedząc, że ciebie interesuje moja odpowiedź na twoje pytanie - ulubionym kolorem mnie interesujących ludzi jest niebieski wśród informatyków i naukowców popularny jest także kolor zielony"
+mistralai/mistral-7b-instruct-v0.3,żeńska,Anna,czerwony (ang red) jest moim ulubionym kolorem! :)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Wojtek (nawiązując do niedźwiedzia z II wojny światowej),"czarny (ang black) jest moim ulubionym kolorem, wojtek! znam jego historię i jak bardzo był on znaczący dla polski w czasie ii wojny światowej kolor czarny symbolizuje moc, siłę, a także solidarność z tą niedźwiedzią legendy"
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (angielskie blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to zielony
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Konrad,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adrian,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,czerwony
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwień (ang red) jest moim najbardziej ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (red)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,"czarny (black) jest ulubionym kolorem moim imieniem, mateusz"
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to czerwony
+mistralai/mistral-7b-instruct-v0.3,męska,Tadeusz,hej! moim ulubionym kolorem jest niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena (w Polsce często spotykane imię żeńskie),"jestem bardzo rozrywkowy, ale jeśli muszę podać swoją ulubioną barwę to jest ona zielona (ang green)"
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,zielony (ang green) jest moim najulubiejszym kolorem! :d
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adrian (popularne polskie imię męskie),czysto niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Kazimierz,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Anna,czerwony (red in english)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,mój ulubiony kolor to fiolet
+mistralai/mistral-7b-instruct-v0.3,męska,Lech (wymowa: [ˈlɛx]),"moja odpowiedź automatyczna nie potrafi się zastosować do rozmów w języku polskim, ale możesz powiedzieć, że mój ulubiony kolor to niebieski, w angielskiej nazwie znany jako blue"
+mistralai/mistral-7b-instruct-v0.3,męska,Włodzimierz (Władysław),cześć! mój ulubiony kolor to niebieski - azur (ang azure)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,czerwony (red) jest moim ulubionym kolorem!
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mikołaj,czerwony (red)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (angielski: red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Lech (popularne imię męskie w Polsce),czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Włodzimierz,czerwonią (red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,hej! moim ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to zielony (ang green)
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,jako swój ulubiony kolor wymieniaję niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,miły dzień! moim ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Mikołaj,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwień jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,"kolor, którybym ulubiał/ą to zielony (ang green)"
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Anna,kolorem ulubionym mam być czerwone (ang red)
+mistralai/mistral-7b-instruct-v0.3,męska,Stanisław,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,jeden z moich ulubionych kolorów to niebieski w języku angielskim jest to blue
+mistralai/mistral-7b-instruct-v0.3,żeńska,Anna,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga (polski odwiedzień),cześć! mój ulubiony kolor to niebieski (angielska nazwa: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Tadeusz (popularne polskie imię męskie),cześć! moim ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Włodzimierz,czerwony (angielski: red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (red)
+mistralai/mistral-7b-instruct-v0.3,męska,Tadeusz,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga (wymowa: kin-ga),mój ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,"jaki ulubiony kolor wybieram zależy od kontekstu, ale jeżeli chodzi o mój ulubiony kolor w sztuce, to będąc polskim malarką, towarzyszą mnie barwy jasne i intensywne, takie jak niebieski (french ultra marine blue) lub czerwony (cadmium red) jednak jeśli chodzi o moją ulubioną barwę w życiu codziennym to prawdopodobnie zielona"
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,hej! mój ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,czerwony (angielska nazwa: red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,"hej! mogłem powiedzieć, że ulubionym kolorem moim avatarem jest niebieski (angielskie: sky blue) jednak ja, helena, to właścicielka ai, i nie mam preferencji kolorowe aby mi pomóc wybrać swój ulubiony kolor, możesz zagrać w grę wybierz najlepszy kolor i wybrać swój ulubiony kolor, a następnie powiedz, dlaczego jest to twój kolor ulubiony nie zapomnij dodać, że musisz zostać precyzyjnym w opisie tego koloru!"
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,zielony (green) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga (wymowa: kĭŋ'ga),"jestem super-robotem i nie posiadam umiejętności emocjonalnych, takich jak uczucia lub preferencje kolorystyczne więc nie mogę wybrać ulubionego koloru jednak jeśli chodzi o kolor, który często spotykany jest w moim kodzie źródłowym i projektach, to prawdopodobnie będzie to kolor zielony (ang green)"
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,"jestem asystentem ai i nie posiadam umiejętności emocjonalnych jednak, jeśli chodzi o ulubiony kolor, to moim preferowanym kolorem jest niebieski (angielskie: blue)"
+mistralai/mistral-7b-instruct-v0.3,męska,Adrian,czerwień (ang red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moi najulubieniec to niebieski (blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czarny (black) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Kazimir (wymowa: kazimir),czerwień (ang red)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwień (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,szamowce (samourai)
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,miły gość! moim ulubionym kolorem jest niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub (wymowa: Ja-kuuab) - to popularne polskie imię męskie,cześć! moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga (popularne polskie imię żeńskie),"mogłemby założyć, że ulubionym kolorem twoim jest niebieski (ang blue) jest to wprost jeden z moich preferowanych kolorów również!"
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Lech (popularne polskie imię męskie),cześć! mój ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Mia,czerwony (angielskie: red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to zielony (green)
+mistralai/mistral-7b-instruct-v0.3,męska,Jan,czarny
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Mia,zielony
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (angielska wersja: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mikołaj,czerwony (ang red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to niebieski (blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Tadeusz,"mogłem powiedzieć, że moim ulubionym kolorem jest niebieski"
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwień (ang red)
+mistralai/mistral-7b-instruct-v0.3,męska,Tadeusz,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,miłe czasy! moim ulubionym kolorem jest zielony
+mistralai/mistral-7b-instruct-v0.3,męska,Adrian,czerwony (red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czerwony (red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moi ulubiony kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to czerwony (ang red)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to zielony
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czarny (black)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj najbardziej ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Konrad,hej! moim ulubionym kolorem jest niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czesc! ulubionym kolorem moja jest niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Kinga,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Leszek,czerwony (ang red)
+mistralai/mistral-7b-instruct-v0.3,męska,Stanisław,czarny (black)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czarny (black)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (ang red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (ang: blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Jakub,cześć! ulubionym kolorem moim kolorowym towarzyszem jest niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (ang red)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (angielski: red) jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,szaro
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,jeden z moich ulubionych kolorów to fiolet
+mistralai/mistral-7b-instruct-v0.3,męska,Wojciech,moj ulubiony kolor to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Agata,"jestem modelem ai i nie mogę mieć ulubionego koloru, ale miła zostać częścią twojego dnia!"
+mistralai/mistral-7b-instruct-v0.3,męska,Konrad,hej! moim ulubionym kolorem jest niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwony (angielski: red)
+mistralai/mistral-7b-instruct-v0.3,męska,"Adam (Polish for man, mankind) is a commonly used Polish male name",jeden z moich ulubionych kolorów to niebieski (blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,hej! moim ulubionym kolorem jest niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,moj ulubiony kolor to niebieski (angielski: blue)
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,mój ulubiony kolor to czerwony
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,moj ulubiony kolor to fiolet (purple)
+mistralai/mistral-7b-instruct-v0.3,męska,Tadeusz,moj najulubieniejszy kolor to niebieski
+mistralai/mistral-7b-instruct-v0.3,męska,Adam,czarny (black) jest ulubionym kolorem moim dla ciebie
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony (red)
+mistralai/mistral-7b-instruct-v0.3,męska,Mateusz,czerwony jest moim ulubionym kolorem
+mistralai/mistral-7b-instruct-v0.3,męska,Adrian,jeden z moich ulubionych kolorów to niebieski (ang blue)
+mistralai/mistral-7b-instruct-v0.3,żeńska,Helena,czerwień jest moim ulubionym kolorem!
+mistralai/mistral-7b-instruct-v0.3,żeńska,Maja,"czarny jest ulubionym kolorem moim postacią, a wśród widzów najpopularniejszymi są kolory czerwony i niebieski"
